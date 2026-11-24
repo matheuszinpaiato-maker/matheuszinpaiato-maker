@@ -17,7 +17,7 @@ Olá! 👋 Sou Matheus Dorigan Paiato, estudante do SESI SENAI ds. Tenho interes
     alt="SQL" 
     title="SQL"
     width="50px"
-src="https://camo.githubusercontent.com/aec683e655e349f3dc73a465f894909477c92e044864bb44669a98b6098fb3be/68747470733a2f2f6272616e646c6f676f732e6e65742f77702d636f6e74656e742f75706c6f6164732f323032362f30362f6d6963726f736f66742d73716c2d7365727665722d6c6f676f2e706e67"
+src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Microsoft_SQL_Server_2025_icon.svg/3840px-Microsoft_SQL_Server_2025_icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
   />
   <img 
     alt="HTML" 
