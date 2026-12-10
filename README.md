@@ -42,3 +42,10 @@ src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Microsoft_SQL_Serv
     width="50px"
     src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg"
   />
+
+<div>
+  <a href="https://matheuszinpaiato-maker.github.io/">
+    <img height="180em" src="https://github-stats-extended.vercel.app/api?username=matheuszinpaiato-maker&show_icons=true&theme=white&include_all_commits=true&count_private=true&border_color=1E90FF" />
+  </a>
+    <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=matheuszinpaiato-maker&layout=compact&langs_count=16&theme=white&border_color=1E90FF" />
+</div>
